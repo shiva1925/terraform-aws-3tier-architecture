@@ -1,0 +1,33 @@
+# ------------------------------------------------------------------------------
+# IAM Module - Outputs
+# ------------------------------------------------------------------------------
+
+output "ec2_instance_role_arn" {
+  description = "ARN of the EC2 instance IAM role"
+  value       = aws_iam_role.ec2_instance.arn
+}
+
+output "ec2_instance_role_name" {
+  description = "Name of the EC2 instance IAM role"
+  value       = aws_iam_role.ec2_instance.name
+}
+
+output "ec2_instance_profile_arn" {
+  description = "ARN of the EC2 instance profile"
+  value       = aws_iam_instance_profile.ec2.arn
+}
+
+output "ec2_instance_profile_name" {
+  description = "Name of the EC2 instance profile"
+  value       = aws_iam_instance_profile.ec2.name
+}
+
+output "flow_log_role_arn" {
+  description = "ARN of the VPC Flow Log IAM role"
+  value       = aws_iam_role.flow_log.arn
+}
+
+output "rds_monitoring_role_arn" {
+  description = "ARN of the RDS Enhanced Monitoring IAM role"
+  value       = aws_iam_role.rds_monitoring.arn
+}
